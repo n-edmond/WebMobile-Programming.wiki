@@ -23,9 +23,12 @@ From providing a learning environment to providing user protections, GitHub prov
 Creating a Repository is one of the basic steps for using GitHub. After logging in to your GitHub account and downloading GitHub desktop/git bash, click repositories. In the upper right hand corner, there should be green new button. Click the green button; it should bring you to a new page.
 
 Fill out the information as above, then click the green create repository button towards the bottom of the page. You should now have a brand new repository with a basic readme file saved. 
-INSERT IMAGE HERE REPOSITORY CREATION
+
+![Repository Creation](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Repository%20Creation.png)
+
 Now open GitHub desktop and select clone a repository from online on the left-hand side. 
-InSERT IMAGE HERE REPOSITORY CLONE
+![Repository Cloning](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Repository%20Cloning.png)
+
 You should now see the contents of your repository. Add any necessary documents. For this ICP, we will be adding a HTML document.
 
 
