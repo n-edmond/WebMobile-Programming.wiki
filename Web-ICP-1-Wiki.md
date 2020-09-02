@@ -36,7 +36,7 @@ You should now see the contents of your repository. Add any necessary documents.
 
 
 Ensure you have WebStorm, Java, JDK, and any necessary add-ons installed properly onto your computer
-![WebStorm Image](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/WebStorm%20Image.jpg)### 
+![WebStorm Image](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/WebStorm%20Image.jpg)
 Create a basic HTML file titled index.html. Save the file in the desired location and exit the program.
 
 
