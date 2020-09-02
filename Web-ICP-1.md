@@ -7,7 +7,8 @@ ICP 1 covers the basics of using GitHub and showing the basic process of committ
 3. [Creating a HTML Document](#creating-a-html-document)
 4. [Committing to a Repository](#committing-to-a-repository)
 5. [Forking an Existing Repository](#forking-an-existing-repository)
-6. [Summary and Lessons Learned](#summary-and-lessons-learned)
+6. [Issues and Pull Requests](#issues-and-pull-requests)
+7. [Summary and Lessons Learned](#summary-and-lessons-learned)
 
 
 ### **What is GitHub?**
@@ -53,6 +54,14 @@ Forking an existing repository is simple. On the page of the repository you wish
 When it is done, you will now have a copy of that repository!
 ![Forking Complete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Forking%20Complete.jpg)
 
+
+### **Issues and Pull Requests**
+A pull request may be needed to make edits to a users' code. Click the repository or the required folder. Toward the top of the page, click the pull request tab. Start a new pull request and make any desired edits. If there are no conflicts, you may merge your pull requests.
+![Merge Pull Requests](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Merge%20Pull%20Request.jpg)
+
+The process of creating an issue is a simple one and helps other users identify errors, issues, comments, etc that need to be conveyed. This can be done by clicking the issues tab toward the top of the page. Fill out the information staying as specific as possible. Feel free to use the labels and tabs on the right-hand side of the page. 
+![Issue Creation](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Issue%20Creation.png)
+Click the green submit new issue button; it has now been created. The issue may be closed manually or if pull requests are merged.
 
 
 ### **Summary and Lessons Learned**
