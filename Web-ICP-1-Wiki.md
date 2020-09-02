@@ -36,7 +36,7 @@ You should now see the contents of your repository. Add any necessary documents.
 
 
 Ensure you have WebStorm, Java, JDK, and any necessary add-ons installed properly onto your computer
-INSERT IMAGE HERE WEBSTROM
+![WebStorm Image](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/WebStorm%20Image.jpg)### 
 Create a basic HTML file titled index.html. Save the file in the desired location and exit the program.
 
 
@@ -48,9 +48,12 @@ Ensure that you have closed out WebStorm. Reopen GitHub for desktops, and near t
 ## **Forking an Existing Repository**
 
 Forking an existing repository is simple. On the page of the repository you wish to fork, there should be a fork button on the righ-hand side. Click the fork button and GitHub will begin doing the process for you. 
-INSERT IMAGE HERE FORK
+![Forking in Process](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Forking%20in%20Process.jpg)
+
 When it is done, you will now have a copy of that repository!
-INSERT IMAGE HERe FORK COMPLETE
+![Forking Complete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%201/Documentation/Forking%20Complete.jpg)
+
+
 
 ### **Summary and Lessons Learned**
 
