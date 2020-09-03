@@ -60,11 +60,16 @@ using those ideas you can create list similar to the image below
 
 #### **Block and Inline Elements**
 Block elements will essentially form a block on a web page. They can be done many ways including using articles, tables, and videos.
-Inline elements are those contained within block elements, affecting single or multiple words. Sample code for this include using span. If you would like more tags that will use block or inline elements or would just like more information about them, you can find them hhcan be found here (https://www.w3schools.com/html/html_blocks.asp)
+Inline elements are those contained within block elements, affecting single or multiple words. Sample code for this include using span. If you would like more tags that will use block or inline elements or would just like more information about them, you can find them can be found here (https://www.w3schools.com/html/html_blocks.asp)
 
 #### **Video Inclusion**
 There may be times one desires to add a video to the web page. This can be done by including code similar to: ```<iframe width="500" height = "400" src = "https://www.youtube.com/embed/AdOu1lvxD7M"></iframe>```. Note that for the youtube video to work correctly, you must change /watch? in the youtube link for example, to embed/. You should then be able to click and watch the video at the specified dimensions like below. 
 INSERT IMAGE HERE
+
+## CSS
+
+#### **Additional Information**
+CSS is used to help style a web page in a way that is more pleasing and detail than would be if done in html. 
 
 #### **Summary and Lessons Learned**
 
