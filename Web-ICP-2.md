@@ -92,7 +92,7 @@ Return back to the .html file and include the code ```<link href="fileName.css" 
 
 #### **Summary and Lessons Learned**
 
-This ICP served to provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. Using these basic concepts, you can easily create a web page that is intricate and ambitious. 
+This ICP served to provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. Using these basic concepts, you can easily create a web page that is intricate and ambitious. While I did not give an example of every bit of code I used, the basics provided here were enough to allow me to write the html codes for ICP 2. 
 
 
 _written by N. Edmond for CS 490 on 2 Sept 2020_
