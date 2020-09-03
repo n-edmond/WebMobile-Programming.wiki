@@ -8,7 +8,6 @@ ICP 2 contains basic code that introduces the concepts of paragraphs, headings, 
 * [Paragraphs](#paragraphs)
 * [Ordered and Unordered Lists](#ordered-and-unordered-lists)
 * [Block and Inline Elements](#block-and-inline-elements)
-* [Buttons](#buttons)
 * [Video Inclusion](#video-inclusion)
 
 [CSS](#css)
@@ -59,7 +58,14 @@ To create an unordered list, you use the same style to create the list.
 
 using those ideas you can create list similar to the image below
 
+#### **Block and Inline Elements**
+Block elements will essentially form a block on a web page. They can be done many ways including using articles, tables, and videos.
+Inline elements are those contained within block elements, affecting single or multiple words. Sample code for this include using span. If you would like more tags that will use block or inline elements or would just like more information about them, you can find them hhcan be found here (https://www.w3schools.com/html/html_blocks.asp)
+
+#### **Video Inclusion**
+There may be times one desires to add a video to the web page. This can be done by including code similar to: ```<iframe width="500" height = "400" src = "https://www.youtube.com/embed/AdOu1lvxD7M"></iframe>```. Note that for the youtube video to work correctly, you must change /watch? in the youtube link for example, to embed/. You should then be able to click and watch the video at the specified dimensions like below. 
 INSERT IMAGE HERE
+
 #### **Summary and Lessons Learned**
 
 This ICP served to provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. Using these basic concepts, you can easily create a web page that is intricate and ambitious. 
