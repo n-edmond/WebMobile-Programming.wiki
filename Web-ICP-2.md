@@ -70,16 +70,18 @@ INSERT IMAGE HERE
 
 #### **Additional Information**
 CSS is used to help style a web page in a way that is more pleasing and detail than would be if done in html. There are a plethora of ways that you can organize and arrange your code to make the webpage more appealing using CSS. One simple example would be adjusting the styling of the ordered (numbered) list. Using the code
+
     a{
     font-size: 14px;
     margin-left: 25px;
     list-style-type: upper-roman;
     } 
+
 in conjunction with ```<ol class = "a> ....</ol>``` will provide a table similar to below. 
 
 This code is inserted in the .css file. This is done by creating a new file and selecting Stylesheet. Give the file your desired name. 
 INSERT IMAGE HERE
-Return back to the .html file and include the code ```<link href="fileName.css" type="text/css" rel="stylesheet"> to access the styles saved in the .css
+Return back to the .html file and include the code ```<link href="fileName.css" type="text/css" rel="stylesheet">``` to access the styles saved in the .css
 
 #### **Summary and Lessons Learned**
 
