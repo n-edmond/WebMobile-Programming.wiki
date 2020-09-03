@@ -3,8 +3,8 @@
 ICP 2 contains basic code that introduces the concepts of paragraphs, headings, ordered/unordered lists, div/span elements, block/inline elements, clickable images, and videos in an HTML document. This section also will cover the basics of CSS inclusion through the creation of a simple homepage.  
 
 [HTML](#html)
-* [Paragraphs](#paragraphs)
 * [Headings](#headings)
+* [Paragraphs](#paragraphs)
 * [Ordered and Unordered Lists](#ordered-and-unordered-lists)
 * [Div and Span Elements](#div-and-span-elements)
 * [Block and Inline Elements](#block-and-inline-elements)
@@ -17,12 +17,35 @@ ICP 2 contains basic code that introduces the concepts of paragraphs, headings, 
 [Summary and Lessons Learned](#summary-and-lessons-learned)
 
 ## HTML
+
+#### **Headings**
+Headers are an important part of a webpage. They inform you about the topic of the page or specific sections of the page you are looking at. They are simple to use too! using ```<h1></h1>``` will allow you to create a header of the largest size. You can decrease the size of the header by incrementing the number by 1. Clever usage of spans can allow for you to create a header similar to this:
+INSERT IMAGE HERE
+
+#### **Div and Span Elements**
+Divs will allow you to make changes to an entire block of text. This can be done using the code structured below:
+
+    <div>
+    ....
+    </div>
+
+By inserting styles between the braces (like so ```<div style= "...">```, you may make changes to the entire block without using CSS. 
+
+Spans will allow you to make changes (multiple or singular) to an entire line of text. This can be done by using the code similar to this ```<h1><span style= "color:darkred; font-family:Verdana; font-weight:bold"  >JOKER</span></h1>```. You may add as much or few as you would like and it is a good way to do many things with a single line. 
+
 #### **Paragraphs**
+Paragraphs are a simple bit of code used to create paragraphs in HTML. By using the code below, you could easily type a very simple sentence in the color white:
+
+    <p style = "color: white" > This is a test sentence
+    </p>
+    
+You can provide emphasis on a word buy using the ```<em>insert word</em>```. This will italicize the words between the symbols. You can further improve the style of your text by adding ```<strong>insert text</strong>```. This will allow you to place word(s) in boldface. Expanding on the formatting as desired, you can end up with something similar to the image below!
+INSERT IMAGE HERE
 
 
 #### **Summary and Lessons Learned**
 
-This ICP served provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. 
+This ICP served to provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. Using these basic concepts, you can easily create a web page that is intricate and ambitious. 
 
 
 _written by N. Edmond for CS 490 on 2 Sept 2020_
