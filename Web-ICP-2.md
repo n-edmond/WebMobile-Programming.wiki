@@ -4,9 +4,9 @@ ICP 2 contains basic code that introduces the concepts of paragraphs, headings, 
 
 [HTML](#html)
 * [Headings](#headings)
+* [Div and Span Elements](#div-and-span-elements)
 * [Paragraphs](#paragraphs)
 * [Ordered and Unordered Lists](#ordered-and-unordered-lists)
-* [Div and Span Elements](#div-and-span-elements)
 * [Block and Inline Elements](#block-and-inline-elements)
 * [Buttons](#buttons)
 * [Video Inclusion](#video-inclusion)
@@ -42,7 +42,24 @@ Paragraphs are a simple bit of code used to create paragraphs in HTML. By using 
 You can provide emphasis on a word buy using the ```<em>insert word</em>```. This will italicize the words between the symbols. You can further improve the style of your text by adding ```<strong>insert text</strong>```. This will allow you to place word(s) in boldface. Expanding on the formatting as desired, you can end up with something similar to the image below!
 INSERT IMAGE HERE
 
+#### **Ordered and Unordered Lists**
+Ordered and unordered lists will allow you to make numbered and bullet styled lists respectively. You can make an ordered list using the code
 
+    <ol>
+      <li>insert text here</li>
+      ....
+    </ol>
+
+To create an unordered list, you use the same style to create the list. 
+
+    <ul>
+      <li>insert text here</li>
+      ...
+    </ul>
+
+using those ideas you can create list similar to the image below
+
+INSERT IMAGE HERE
 #### **Summary and Lessons Learned**
 
 This ICP served to provide understanding of commonly used tags in HTML to produce a page that is pleasing to view and easy to navigate. It is a fun and simple way to help to familiarize one with HTML formatting while still allowing the user to have the freedom to test their creativity. Using these basic concepts, you can easily create a web page that is intricate and ambitious. 
