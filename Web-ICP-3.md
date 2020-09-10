@@ -3,8 +3,13 @@
 ICP 3 contains basic code that introduces java script while making use of the concepts we are already aware of. We use a combination of these processes to create a simple rock paper scissors game with UI. ICP 3 also covers the basics of BootStrap and making responsive web pages. 
 
 * [Creating a Rock Paper Scissors Game with Java Script](#creating-a-rock-paper-scissors-game-with-java-script)
-
+    * Creating the Framework
+    * Creating Functionality
+    * Final Results 
 * [Using Bootstrap](#using-bootstrap)
+    * Creating the Header
+    * Creating a Grid Using Bootstrap
+    * Final Results
 
 * [Summary and Lessons Learned](#summary-and-lessons-learned)
 
@@ -74,3 +79,61 @@ With a bit of fidgeting and adjusting as desired, you can end up with a page sim
 
 
 ### Using Bootstrap
+Bootstrap can be used to provide simple formatting that will require less lines of code that using a style.css. Bootstrap can essentially contain libraries of completed classes for you to use and adjust as desired. We will create a simple resume page as an example of Bootstrap. 
+
+##### CREATING THE HEADER
+To begin, you must first include the following code into your ```<head></head/```:
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+This will allow you to view the content with sizing appropriate for mobile phones and allow you to make use of the bootstrap libraries. You may then begin editing the .html page to create a general layout of how you would like to create your webpage. This course provided starter code to create this, so I will only briefly cover the mechanics. To create a header that will look similar to this:
+
+![image 4](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/image%204.png?raw=true)
+
+you can use either ```<hr>``` to create a horizontal line or you can use a table. Using a table can offer a bit more formatting all at once so it can be accomplished like so:
+
+    <div class="container">
+    <table class="table"><!--inserting a table with 2 columns for the image, name and designation-->
+        <thead>
+        <tr>
+            <th><img src="https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/SampleImages/bean.jpg?raw=true"
+                     class="img-responsive" alt="Mr. Bean" width="100" height="100"><!--this will create a 100*100 image as the first column of the table head-->
+            <th><!--this will create a secondary column head for the table-->
+                <h1 class = "text-right" >Nehesia Edmond<br></h1><!--this will right justify the name, inserting a break forces it to still be part of the same column-->
+                <h3 class = "text-muted">Computer Science Student</h3><!--this will slightly fade the designation so it is muted-->
+            </th>
+        </tr>
+        </thead>
+    </table>
+    </div>
+
+Review the code comments. They will explain what each element does. With a bit of adjusting you may also fix the margin of the table to allow it to be the smaller/larger.
+
+##### CREATING A GRID USING BOOTSRAP
+We would next like to add images and links describing any projects that you have completed. This can be done by creating a grid. Grids can help provide useful formatting for images, text, and links. This can be accomplished like so:
+
+    <div class = "container"><!--using predefined classes from bootstrap to arrange the bottom row of images-->
+    <div class="col-md-3"><!--used to place all the images on the same row-->
+
+        <!--image is 555*300 CHANGING FROM DEFAULT IMAGE SIZE TO MAKE IT MATCH OTHER IMAGES-->
+        <img src="https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/SampleImages/app1.png?raw=true" class="img-responsive" alt="image" width="555" height="300">
+        <h3>APPIFY</h3><!--TO DO STEP 3-->
+        <p><a href="https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/SampleImages/app1.png">https://github.com/n-edmond/WebMobile-Programming//Documentation</a></p>
+    <!--INSERT MORE CODE AS DESIRED-->    </div>
+
+By formatting as desired, you may end up with a result similar to this:
+
+![image 6](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/image%206.png?raw=true)
+
+##### FINAL RESULTS
+Combining all the elements listed above, you can end up with a final product similar to this:
+
+![image 7](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/image%207.png?raw=true)
+
+### Summary and Lessons Learned
+
+ICP 3 covered the basics of java script and boot strap. While the class did mention a few possible bits of code you can use, I used other resources to help me accomplish the code, namely w3school and stackexchange. With the bit of code provided here you should be able to create a simple rock paper scissors game and a small resume web page.  
+This ICP provided a great opportunity to combine all the elements of what you have learned so far to create a simple and appealing webpage. Bootstrap in particular can be very useful, however, it was not super intuitive for me to use and the resources listed above provided much more support 
