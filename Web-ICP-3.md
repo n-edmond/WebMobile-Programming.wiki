@@ -2,11 +2,11 @@
 
 ICP 3 contains basic code that introduces java script while making use of the concepts we are already aware of. We use a combination of these processes to create a simple rock paper scissors game with UI. ICP 3 also covers the basics of BootStrap and making responsive web pages. 
 
-[Creating a Rock Paper Scissors Game with Java Script](#creating-a-rock-paper-scissors-game-with-java-script)
+* [Creating a Rock Paper Scissors Game with Java Script](#creating-a-rock-paper-scissors-game-with-java-script)
 
-[Using Bootstrap](#using-bootstrap)
+* [Using Bootstrap](#using-bootstrap)
 
-[Summary and Lessons Learned](#summary-and-lessons-learned)
+* [Summary and Lessons Learned](#summary-and-lessons-learned)
 
 ### Creating a Rock Paper Scissors Game with Java Script
 Rock, Paper, Scissors is a simple game in which 2 players will throw out a fist, peace sign, or palm for rock, paper, scissors respectively. Rock will beat scissors but lose to paper; Paper will beat rock but lose to scissors; Scissors will beat paper but lose to rock; Like symbols will tie. This webpage will follow the same rules, have the user play vs the computer. The player will click one of the signs they wish to throw and the score will be kept. 
@@ -28,7 +28,7 @@ By placing the above code inside ```<div class = "selections"></div>``` and crea
 
 The above code will allow my selection buttons to be centered and without a border/outline. You are free to further customize the buttons as desired to end up with a result akin to this:
 
-INSERT IMAGE HERE
+![image 1](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/image%201.png)
 
 Note that my code does include a bit that will allow the image to get slightly larger when hovered over, however, it is not necessary for the game to function. 
 
@@ -53,11 +53,23 @@ You may now create the win conditions. Since an array is used and the win condit
     }
 The comments in the code will provide a line-by-line breakdown of what each section is intended to do. 
 
-The next bit would be tracking choices. This can be down twofold. The first is to create a choice function. This function will allow the program to generate the computer's choice and do a win check. 
-##### FINAL RESULTS
-With a bit of fidgeting you can end up with a page similar to below as a final product:
+The next bit would be tracking choices. This can be down twofold. The first is to create a choice function. This function will allow the program to generate the computer's choice and do a win check. The function must contain: the function created for the computer player, and 2 variables each containing the win function. You may add more to this function to create fun displays, images, announcements, whatever you desire for your web page. 
 
-INSERT IMAGE
+You must also create a way to actually determine what each button click is assigned to. This can be done using an eventListener. The code
+
+    buttonSelect.forEach(buttonSelect => {/*runs for each individual button*/
+    buttonSelect.addEventListener('click', e => {//adds event for button click
+        const selB = buttonSelect.dataset.selection; /*will retrieve the value of the button (r,p,s)*/
+        const selection = SELECTIONS.find(selection => selection.name === selB )//loops through to find out what button the user has selected from the array
+        choose(selection);/*function call here. for user and comp choice*/
+    })
+    })
+will create an event for each of the buttons you've created and retrieve the data-selection info you've saved to each button. It will then loop through a created variable to find what the user has selected into the global array that was created earlier. You should call the function you've created just before this one here. This will essentially run the entire program. 
+
+##### FINAL RESULTS
+With a bit of fidgeting and adjusting as desired, you can end up with a page similar to below as a final product:
+
+![image 2](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%203/Documentation/image%202.png)
 
 
 
