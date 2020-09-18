@@ -5,12 +5,12 @@ ICP 4 goes more in depth with using javascript and introduces the concept of jqu
 [Object Oriented Programming](#object-oriented-programming)
 * [Var vs. Let](#var-vs.-let)
 * [this Keyword](#this-keyword)
-* [Combining the ideas: Hover Image](#combining-the-ideas:-hover-image)
+* [Combining the ideas: Hover Image](#combining-the-ideas-hover-image)
 
 [Accessing API](#html)
 * [XMLHttp Requests](#xmlhttp-requests)
 * [Using AJAX](#using-ajax)
-* [Combining the ideas: Github Search](#combining-the-ideas:-github-search)
+* [Combining the ideas: Github Search](#combining-the-ideas-github-search)
 
 [Summary and Lessons Learned](#summary-and-lessons-learned)
 
