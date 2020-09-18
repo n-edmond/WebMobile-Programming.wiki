@@ -80,7 +80,7 @@ Once the request has been opened, you must now send it. This can be done with ``
 
 You can continue working on the starter code to make the information actually appear on the screen. I've ended up with something like this:
 
- 
+![search 1](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%204/Documentation/search%201.png)
 
 ## Summary and Lessons Learned
 This ICP covered object oriented programming using JavaScript and using jquery to access APIs. It did allow for a good experience and shows the many ways you can manipulate your web page as desired. I did find the concepts with using and accessing data from APIs to be challenging so a good resource is always w3school and stack exchange.
