@@ -38,7 +38,7 @@ Using some of the basic ideas provided here, we can make make images appear into
 
 ![hover 1](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%204/Documentation/hover%201.png)
 
-we want to make it so when we hover on the image, it will appear in the desired location. This can be done by using let or var. I opted to use let since I wasn't going to use those objects frequently and had no need for them outside of the block. What we need to do is retreive the images already provided then, place them into another section. This can be done like so:
+we want to make it so when we hover on the image, it will appear in the desired location. This can be done by using let or var. I opted to use let since I wasn't going to use those objects frequently and had no need for them outside of the block. What we need to do is retrieve the images already provided then, place them into another section. This can be done like so:
 
     function upDate(previewPic) {//will update the image.This will not change the image back after the mouse is removed
     let src_retrieval = previewPic.getAttribute("src");//variable that retrieves the src from html
@@ -69,7 +69,18 @@ This can be used to request data from a server. Its helpful to retrieve informat
 AJAX will use a combination of XML Http, JavaScript, and HTML DOM. It can allow for you to update parts of a page without the need to refresh it. It is interesting to use and samples with the use of AJAX can be found [here](https://www.w3schools.com/xml/ajax_examples.asp)
 
 #### Combining the ideas: Github Search
-We can combine some of the ideas mentioned here to help create a webpage that will provide information about a person using their github user name. Again, for this web page we already have starter code handy. So I will mostly focus on the function that will retrieve the information from github's API. 
+We can combine some of the ideas mentioned here to help create a webpage that will provide information about a person using their github user name. Again, for this web page we already have starter code handy. So I will mostly focus on the function that will retrieve the information from github's API.
+
+To retrieve information from an API, the general goal is to create the object and open a request. The format for doing so is:
+
+    var xhttp = new XMLHttpRequest();//created xhttp request object
+    xhttp.open('GET', "https://api.github.com/users/" + user, true);//opens the request
+
+Once the request has been opened, you must now send it. This can be done with ```xhttp.send()```.
+
+You can continue working on the starter code to make the information actually appear on the screen. I've ended up with something like this:
+
+ 
 
 ## Summary and Lessons Learned
 This ICP covered object oriented programming using JavaScript and using jquery to access APIs. It did allow for a good experience and shows the many ways you can manipulate your web page as desired. I did find the concepts with using and accessing data from APIs to be challenging so a good resource is always w3school and stack exchange.
