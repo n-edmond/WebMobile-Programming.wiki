@@ -25,7 +25,7 @@ The To Do List is very simple to use and pretty intuitive.
 
 The header contains both the countDown timer and the title of the Webpage. This timer is counting down from  24 September 2020 to 15 December 2020. 
 
-INSERT IMAGE
+![Add](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%205/Documentation/Add.png)
 
 The user may add their desired tab by typing into the text box, then clicking the Add To List button
 
