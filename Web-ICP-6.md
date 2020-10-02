@@ -51,6 +51,10 @@ While the Contact Us tab is available to click, I did not have time to create a 
 
 If the user wishes go go back to the home page, this can be done by clicking the webpage title Find your Recipe!!! or the About US tab. 
 
+The completed page will look similar to below:
+
+![Completed Product](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%206/Documentation/Completed%20Product.jpg)
+
 #### How to Create Product
 
 This webpage has majority of it already created for us. We will only focus on the function that makes use of the API and its key useage. 
