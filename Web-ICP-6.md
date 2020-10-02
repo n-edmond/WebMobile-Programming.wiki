@@ -3,10 +3,9 @@
 ICP 6 goes a bit more in depth with API usage and introduces the concept of restful APIs. We then learn a few services for angular to help access APIs that require keys. Restful APIs offer much flexibility by allowing multiple calls. It is not tied to only XML but to XML, JSON, etc. The downside of using Restul APIs is that you cannot maintain a state in rest. 
 
 [Rest API](#rest-api)
-
-* [Rest Operations](#rest-operations)
 * [Angular HTTP Client](#angular-http-client)
 * [Observables](#observables)
+* [Rest Operations](#rest-operations)
 
 [How to Use and Create Product](#how-to-use-and-create-product)
 * [How to Use Product](#how-to-use-product)
@@ -16,12 +15,21 @@ ICP 6 goes a bit more in depth with API usage and introduces the concept of rest
 
 
 ## Rest API
-
-#### Rest Operations
-
 #### Angular HTTP Client
+This allows for reading of servers from a distance. It will essentially make and handle request to the server. HTTP request in angular are accessed using observables. 
 
 #### Observables
+Observables are declarative objects that will provide the support needed to messages. They are capable of delivering many types of values at once. This leads us to Rest Operations. 
+#### Rest Operations
+It is recommended that you use Rest APIs when you need to accomplish several things at once and there are certain things you want to do to a server.
+
+- Get will retrieve information representation only. It will not modify that information provided by the given API and are relatively save to use. 
+- Put will allow you to update your resources. 
+- Patch will allow for small updates to resources.
+- Delete will allow you to delete resources.
+- Post will create subordinate resources.
+
+A much more in depth coverage of the Rest Operations can be found [here](#https://restfulapi.net/http-methods/#get)
 
 ## How To Use and Create Product
 
@@ -56,6 +64,24 @@ This will take you to a page similar to this:
 
 ![API Results](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%206/Documentation/API%20Results.jpg)
 
+We want to retrieve the information provided above and place it into our webpage for the user to see. We begin by editing the searh-recipe-component.ts file. This is an important piece of our code and can be accessed using the general format 
+
+      this._http.get('https://api.edamam.com/search?q=' + this.recipeValue + '&' + this.rcredentials + '&from=0&to=10&calories=591-722&health=alcohol-free'
+      ).subscribe(result => {
+        this.recipeList = result['hits'];
+
+        console.log(this.recipeList);
+        },
+        error => {
+      });
+
+We've explained the purpose of get above. The variables this.recipeValue or this.rcredentials refer to the user input of the food type (pizza) while the rcredentials is the client_id and app_id combined for readability. 
+
+subscribe will keep your information essentially so the API can continue to be reached and used as needed. error=> will help provide a bit of error handling.  This is the main idea for accessing the information from an API. You can then go on the search-recipe.component.html page to begin editing and accessing the information as desired. You can create the UI in whichever way you desire. To make the information appear on the screen you will still need to use code similar to below:
+
+```<div *ngFor="let recipe of recipeList" .....</div>```
+
+This will allow you to iterate through an array of items as needed. 
 
 
 ## Summary and Lessons Learned
