@@ -45,5 +45,18 @@ If the user wishes go go back to the home page, this can be done by clicking the
 
 #### How to Create Product
 
+This webpage has majority of it already created for us. We will only focus on the function that makes use of the API and its key useage. 
+The APIs we used in this program are linked to foursquare](#https://foursquare.com/) and [edamam](#https://developer.edamam.com/). Follow the prompts to receive your application id and client id. 
+
+Place the client ids in the link as demonstrated below:
+
+```https://api.edamam.com/search?q=chicken(THIS WILL SEARCH FOR CHICKEN RECIPES)&app_id= ENTER YOUR APPLICATION ID &app_key= ENTER YOUR CLIENT ID&from=0&to=3 (THIS WILL LIMIT DISPLAYS TO 3)&calories=591-722&health=alcohol-free```
+
+This will take you to a page similar to this:
+
+![API Results](https://github.com/n-edmond/WebMobile-Programming/blob/master/Web/Web%20ICP%206/Documentation/API%20Results.jpg)
+
+
+
 ## Summary and Lessons Learned
 Restful APIs can have many uses, particularly if you need to access an API that requires a key. They allow for flexibility and versatility. It provides a simpler process where it functions as a response or request mechanism. 
