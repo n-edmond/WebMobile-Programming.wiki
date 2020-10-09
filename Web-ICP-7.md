@@ -44,6 +44,7 @@ Similarly, delete can be accomplished using a combination of the DELETE and Remo
 This section will essentially be the area where we would want to track the user input. 
 
 A few sections needed to be edited, mainly the   ngOnInit() and the inclusion of onFormSubmit(form: NgForm) and getBookDetails(id). The getBookDetails function will retrieve the information about the book from the api. It can be accomplished like so:
+
     getBookDetails(id){ 
     this.api.getBook(id)
       .subscribe(data => {
@@ -51,7 +52,25 @@ A few sections needed to be edited, mainly the   ngOnInit() and the inclusion of
         this.book = data;
     });
 
+The onFormSubmit() acts as a trigger when the user clicks the required icon. It should force the information to update once the user has clicked the icon. It can be accomplished using:
 
+    onFormSubmit(form: NgForm) { // idea taken from your book-create.component.ts section. trying to update the info
+    this.api.updateBook(this.route.snapshot.params['id'], form)
+      .subscribe(res => {
+        const id = res['_id']; // changed to constant
+        this.router.navigate(['/book-details', id]).then(r => {});
+      }, (err) => {
+        console.log(err);
+      });
+The ngOnInit() method is a way of handling any additional initializations that are needed (i.e having a isbn section). The information desired is generally up to the programmer, however, the general format is included below:
+
+    ngOnInit() { 
+    this.getBookDetails(this.route.snapshot.params['id']);
+    this.bookForm = this.formBuilder.group({
+      isbn: [null, Validators.required],
+       ..................
+    });
+    } 
 Finally, we must actually display the information via book-details.component.html. This is done similarly to how we've previously completed .html pages. The programmer can format/design it as desired though it is simpler to use the same style of code that was provided in book-create.component.html page. 
 
 You can end up with a result similar to this
