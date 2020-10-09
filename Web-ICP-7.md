@@ -2,12 +2,59 @@
 
 ICP 7 covers MEAN Stack, MongoDb, Node.js, and Express.js.  
 
-[MEAN Stack](#mean-stack)
-* [Front End of Mean](#front-end-of-mean)
-* [Back End of Mean](#back-end-of-mean)
-
 [How to Use and Create Product](#how-to-use-and-create-product)
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
 
-[Summary and Lessons Learned](#summary-and-lessons-learned)
+## How to Use and Create Product
+This is a relatively basic library management system where the user can add a new book, update the information as desired, and delete the books from the list. It is relatively user friendly and pretty intuitive to use.
+
+### How to Use Product
+The webpage starts off on a home page similar to below.
+
+INSERT HOME PAGE IMAGE
+
+If the user wishes to add information, they would click on the plus button. It will take them to a new page where they must insert the information for all the columns. 
+
+INSERT INFO IMAGE
+
+When a user wishes to edit the information, they would need to click the title of the book they wish to update, then click the pencil icon. They are free to change the information as desired.
+
+INSERT EDIT IMAGE
+
+When a user wishes to delete the information, they would need to click the title of the book they wish to delete, then click the trash icon. This will remove the item. 
+
+INSERT IMAGE WITH ITEM DELETED
+
+### How to Create Product
+Because much of the source code was given, while 3 pages needed editing, I'll focus mainly on the  pages that are most relevant for adding update and delete functionality.
+
+##### book.js
+This section is where we will actually call the update and delete functions. 
+When updating the information we would need to route the request for information. This can be done using a combination of the the PUT method and mongodb's UpdateOne() method. 
+
+    router.put('/:id',function(req, res, next){
+    Book.updateOne(req.body,function(err, post) {
+    .........
+    }); 
+
+Similarly, delete can be accomplished using a combination of the DELETE and Remove() methods. The syntax would be similar to the code given above. Simply replace the .put and updateOne with the delete and remove methods respectively. Note that the parameters of the remove method would not be the same as what was used for the UpdateOne() method. 
+
+##### book-edit.component.ts
+This section will essentially be the area where we would want to track the user input. 
+
+A few sections needed to be edited, mainly the   ngOnInit() and the inclusion of onFormSubmit(form: NgForm) and getBookDetails(id). The getBookDetails function will retrieve the information about the book from the api. It can be accomplished like so:
+    getBookDetails(id){ 
+    this.api.getBook(id)
+      .subscribe(data => {
+        console.log(data);
+        this.book = data;
+    });
+
+
+Finally, we must actually display the information via book-details.component.html. This is done similarly to how we've previously completed .html pages. The programmer can format/design it as desired though it is simpler to use the same style of code that was provided in book-create.component.html page. 
+
+You can end up with a result similar to this
+
+INSERT COMPLETE PROJECT IMAGE 
+
