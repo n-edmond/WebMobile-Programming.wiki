@@ -101,3 +101,4 @@ Then end the myLogin function. This will now take you to a blank page when you r
 ![complete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP8/Documentation/complete.png)
 
 ## Summary and Lessons Learned
+This ICP serves to introduce android studio and to create a simple app. The app will allow the user to log in, open a new page, and allow the user to log out. Android studio does allow for quite a bit of control and creativity for a developer and is a good learning tool for creating apps. 
