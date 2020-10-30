@@ -15,15 +15,15 @@ This application will allow the user to select from multiple different toppings 
 
 The user begins by typing in the order name.
 
-INSERT IMAGE HERE
+![selections](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/selections.png)
 
 They can then select any toppings they want. Only the meat will add additional costs. Once they have made their selections they can then chose from 2 options. The user can click the submit order button. This will open up the users installed email application and allow them to send their receipt. The app will then direct to a new page.
 
-INSERT IMAGE HERE
+![submit](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/submit.png) ![email](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/email.png) ![complete_page](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/complete_page.png)
 
 The user could also select the order summary button. This will take the user to a new page, allowing them to view their order before going back to the main page and submitting the order.
 
-INSERT IMAGE HERE
+![summary](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/summary.png) ![order_summary](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/order_summary.png)
 
 #### How to Create Product
 This project requires the creation of 3 .java files and 3 .xml files. Due to similarities we will only focus on the major aspects of the MainActivity.java, summary.java, and activity_main.xml.
@@ -83,7 +83,7 @@ Once the user has requested the application to do something, we must now define 
 
 The above is enough to give a start with the code and allow you to create a program similar to below:
 
-INSERT IMAGE
+![complete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP9/Documentation/complete.png)
 
 ## Summary and Lessons Learned
 This was an interesting project to accomplish. It does take a bit to get used to intents, but once you do it makes plenty of things a lot easier. This was a bit time consuming to do, but I learned quite a bit attempting this project. Two concepts are crucial for creating the application: explicit and implicit intents. We need to create a function that will open the user's email app; this will be an implicit intent. 
