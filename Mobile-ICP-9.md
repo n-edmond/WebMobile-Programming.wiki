@@ -77,6 +77,5 @@ Some sample code is listed below:
  
 
 ## Summary and Lessons Learned
-
-
+This was an interesting project to accomplish. It does take a bit to get used to intents, but once you do it makes plenty of things a lot easier. This was a bit time consuming to do, but I learned quite a bit attempting this project
 
