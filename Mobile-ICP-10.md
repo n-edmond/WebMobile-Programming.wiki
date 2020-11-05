@@ -41,12 +41,12 @@ Next, we would need to read from the url and save the data. Using the openStream
 
 Using this, we would need to save the information to a string. This can be done via concatenation.
 
-We then would need to parse the string we've created and extract desired values. We can do this by using JSONObject class. Using similar to below
+We then would need to parse the string we've created and extract desired values. We can do this by using JSONObject class. Doing so, we can create a JSON ojbect that we can use to store information similar to below:
 
     JSONObject eqinfo  = new JSONObject(String.valueOf(output));
     JSONArray myinfo = eqinfo.getJSONArray("features") //accesses this array of the API
 
-We would then need to create objects that will access the information we are looking for. The getJSONObject method will allow you to return a JSON object. the getString method will return a string from the specified key. We can change the get method based off what data type the key is. For example, if we need to access a decimal value, we can use the getDouble method. 
+We would then need to create objects that will access the information we are looking for. The getJSONObject method will allow you to return a JSON object. the getString method will return a string from the specified key. We can change the get method based off what data type the key is. For example, if we need to access a decimal value, we can use the getDouble method. Some sample code is provided below:
 
     JSONObject properties = currentEQ.getJSONObject("properties");
     double mag = properties.getDouble("mag");//earthquake magnitured
@@ -56,3 +56,4 @@ The final product should resemble:
 INSERT COMPLETE PIC
 
 ## Summary and Lessons Learned
+Covering APIs is an important aspect of creating applications. It provides a useful way of retrieving data to help create a user friendly application that is appealing to look at.  Mastering this could make for much easier data retrieval and the creation of apps such as this.
