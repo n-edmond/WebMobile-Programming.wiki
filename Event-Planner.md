@@ -8,7 +8,7 @@
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
 
-[Credits](#credit}
+[Project Contributions](#project-contributions)
 * [Edmond](#edmond)
-* [Osula] (#osula)
-* [Helm] (#helm)
+* [Osula](#osula)
+* [Helm](#helm)
