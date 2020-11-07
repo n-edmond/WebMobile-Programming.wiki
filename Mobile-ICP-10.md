@@ -13,15 +13,15 @@ This ICP mainly covers gathering information such as fetching JSON data from API
 #### How to use Product
 This product can be very beneficial to disaster support teams or civilians. It is relatively simple to use. The application will display earthquakes that have recently occurred.
 
-INSERT PIC HOME PAGE
+![Home](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP10/Documentation/Home.png)
 
 The user can then click any of the items listed and it will request the browser you'd like to use.
 
-INSERT PIC ASK ABOUT BROSER
+![chrome](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP10/Documentation/chrome.png)
 
 Once you've chosen your browser, it will then take you to a webpage via a new activity, which will display more information about the earthquake. 
 
-INSERT PIC NEW BROWSER
+![website](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP10/Documentation/website.png)
 
 #### How to Create Product
 To create this product, we do need to have an understanding of using API's and obtaining information from them. Much of this program included starter code so this wiki will cover the more important aspects of making the information viewable to the user. For this code to work, you must include in the manifest ```<uses-permission android:name="android.permission.INTERNET"/>```. 
@@ -53,7 +53,7 @@ We would then need to create objects that will access the information we are loo
 
 The final product should resemble:
 
-INSERT COMPLETE PIC
+![complete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP10/Documentation/complete.png)
 
 ## Summary and Lessons Learned
 Covering APIs is an important aspect of creating applications. It provides a useful way of retrieving data to help create a user friendly application that is appealing to look at.  Mastering this could make for much easier data retrieval and the creation of apps such as this.
