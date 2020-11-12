@@ -4,6 +4,12 @@ This ICP covers accessing different components of an Android device, particularl
 [How to Use and Create Product](#how-to-use-and-create-product)
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
+    * [Manifest](#manifest)
+    * [Instructions if using an emulator](#instructions-if-using-an-emulator)
+    * [Location](#location)
+    * [Photo](#photo)
+    * [Save File](#save-file)
+    * [Recording](#recording)
 
 [Summary and Lessons Learned](#summary-and-lessons-learned)
 
@@ -44,9 +50,10 @@ To begin accessing the hardware on your device, you must specify the permissions
 
 ###### INSTRUCTIONS IF USING A EMULATOR
 
-If using an emulator, there are many issued you can experience. To help mitigate these issues, you must be sure to turn on [microphone abilities](https://stackoverflow.com/questions/5254994/can-the-android-emulator-record-and-play-back-audio-using-pc-hardware#:~:text=While%20the%20emulator%20is%20opened,microphone%20uses%20host%20audio%20input%22.), turn on the [webcamera to allow photos](https://stackoverflow.com/questions/2884620/using-camera-in-the-android-emulator), and allow [locations to be accessed](https://stackoverflow.com/questions/2279647/how-to-emulate-gps-location-in-the-android-emulator). 
+This particular assignment would be done easier if you own an android device. The emulator has difficulty accessing hardware properly. If using an emulator, there are many issued you can experience. To help mitigate these issues, you must be sure to turn on [microphone capabilities](https://stackoverflow.com/questions/5254994/can-the-android-emulator-record-and-play-back-audio-using-pc-hardware#:~:text=While%20the%20emulator%20is%20opened,microphone%20uses%20host%20audio%20input%22.), turn on the [webcamera to allow photos](https://stackoverflow.com/questions/2884620/using-camera-in-the-android-emulator), and allow [locations to be accessed](https://stackoverflow.com/questions/2279647/how-to-emulate-gps-location-in-the-android-emulator). Note that if using the emulator, the sound quality of the recording you make will be poor. This does not indicate that the code written was done poorly, it is just an issue with the emulator. 
 
-###### LOCATION CODE
+###### LOCATION
+
 Using the classes in the android location package, we can access the users last known location. We need to use LatLng to create an object that will represent the longitude/latitude coordinates. General formatting for doing so is ```LatLng name_your_variable = null```. Using the object you just created, you can requestLocationUpdates, there setting the longitude and latitude. You then set your retrieved information to the created variable. A code snippet is provided below. Note that userCurrentLocation is the name of the LatLng object.
 
 
@@ -59,9 +66,15 @@ Using the classes in the android location package, we can access the users last 
     userCurrentLocationCoordinates = new LatLng(latitude, longitude);
     ........
 
-###### PHOTO CODE
+###### PHOTO
 
-To make use of the camera on the device, permissions to access the camera must be verified. 
+To make use of the camera on the device, permissions to access the camera must be verified. If permissions have not been granted, you should then request then set the permissions. A conditional statement like below will allow you to do this:
+
+    if(ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED){
+            ActivityCompat.requestPermissions(this, new String[]{
+                    Manifest.permission.CAMERA}, 100);
+    }
+
 
 Accessing the camera requires the use of an Intent. This would allow you to capture the image the camera produces. Creating the camera intent is similar to how other intents have been used, however, it will make use of the MediaStore method similar to below:
 
@@ -94,6 +107,8 @@ Saving and accessing a file are pretty similar. To save a file, we would need to
 You can apply the same general concepts to make the saved information appear to the user with the FileInputStream method. 
 
 ###### RECORDING
+
+Making a recording on the device is relatively straight-forward. The use of MediaRecorder() is required and allows access to recording and playing audio. Once you have created a variable that will hold that function, you will need to set the audio, output format, output file, and audio encorder for that variable. Prepare the variable you've created, then start it. Formatting should look resemble:
 
         mRecorder = new MediaRecorder();
         mRecorder.setAudioSource(MediaRecorder.AudioSource.MIC);
