@@ -12,11 +12,11 @@ This ICP covers accessing different components of an Android device, particularl
 #### How to use Product
 This is a very basic application that serves as a way of showing how to access the devices' hardware. The user will see a main page:
 
-INSERT MAIN PAGE
+![Home](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/Home.png)
 
 Clicking the Locate Me tab will bring the user to a new activity. There, they will see a marker identifying where they are. 
 
-INSERT HOMECLICK INSERT LOCATION CLICK
+![Location](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/Location.png)
 
 Clicking the Take Photo tab will bring the user to a new activity. There, it will access the device's camera and allow the user to take a photo. The picture is then saved and displayed to the user. The user can cancel the photo or keep it.
 
@@ -24,26 +24,31 @@ INSERT PHOTO KEEP HERE
 
 Clicking the Record tab will bring the user to a new activity. There, the user will see 2 buttons. Clicking the Start Recording button will begin recording the user and change the button name to Stop Recording. After making the recording, the user can select the Play Recording button. This will play back the recording the user just made and change the button name to Stop Playback.
 
-INSERT RECORD, BUTTON PAGE
+![AskRecord](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/AskRecord.png) ![record](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/record.png) ![start](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/start.png)
 
 Clicking the Storage tab will bring the user to a new activity. There, the user will see the option to type a text, save, and open a file. If the user inserts a word then saves it, the words will disappear. Clicking the Open button will display the word. If the user adds another word, it will be concatenated onto the words already saved. 
 
-INSERT IMAGES OF STORAGE
+![storage1](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/storage1.png) ![storage2](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/storage2.png) ![storage3](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/storage3.png)
 
 #### How to create Product
 
 MANIFEST
+To begin accessing the hardware on your device, you must specify the permissions to access. The following permissions should be added to your manifest:
 
        <uses-permission android:name="android.permission.INTERNET"/> <!--must be added-->
-       <uses-permission android:name="android.permission.RECORD_AUDIO" />
-       <uses-permission android:name="android.permission.CAMERA" />
-       <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-       <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-       <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+       <uses-permission android:name="android.permission.RECORD_AUDIO" /> <!--will allow recording-->
+       <uses-permission android:name="android.permission.CAMERA" /> <!--will allow camera access-->
+       <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!--used to access location-->
+       <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!--used to access location-->
+       <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> <!--used to access storage-->
 
-INSTRUCTIONS IF USING A EMULATOR
+###### INSTRUCTIONS IF USING A EMULATOR
 
-LOCATION CODE
+If using an emulator, there are many issued you can experience. To help mitigate these issues, you must be sure to turn on [microphone abilities](https://stackoverflow.com/questions/5254994/can-the-android-emulator-record-and-play-back-audio-using-pc-hardware#:~:text=While%20the%20emulator%20is%20opened,microphone%20uses%20host%20audio%20input%22.), turn on the [webcamera to allow photos](https://stackoverflow.com/questions/2884620/using-camera-in-the-android-emulator), and allow [locations to be accessed](https://stackoverflow.com/questions/2279647/how-to-emulate-gps-location-in-the-android-emulator). 
+
+###### LOCATION CODE
+Using the classes in the android location package, we can access the users last known location. We need to use LatLng to create an object that will represent the longitude/latitude coordinates. General formatting for doing so is ```LatLng name_your_variable = null```. Using the object you just created, you can requestLocationUpdates, there setting the longitude and latitude. You then set your retrieved information to the created variable. A code snippet is provided below. Note that userCurrentLocation is the name of the LatLng object.
+
 
     userCurrentLocation.requestLocationUpdates(LocationManager.GPS_PROVIDER,
                     0, 0, userCurrentLocationListener);
@@ -52,22 +57,19 @@ LOCATION CODE
             longitude = userCurrentLocation
                     .getLastKnownLocation(LocationManager.GPS_PROVIDER).getLongitude();
     userCurrentLocationCoordinates = new LatLng(latitude, longitude);
+    ........
 
-PHOTO CODE
+###### PHOTO CODE
 
-      if(ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED){
-            ActivityCompat.requestPermissions(this, new String[]{
-                    Manifest.permission.CAMERA}, 100);
-        }
-        btOpen.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent cameraIntent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
-                startActivityForResult(cameraIntent, 100);
+To make use of the camera on the device, permissions to access the camera must be verified. 
 
-            }
-        });
-      }
+Accessing the camera requires the use of an Intent. This would allow you to capture the image the camera produces. Creating the camera intent is similar to how other intents have been used, however, it will make use of the MediaStore method similar to below:
+
+     Intent cameraIntent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+     startActivityForResult(cameraIntent, 100);
+
+Once you've done that, you would need to indicate what happens for the activity you just started. Essentially, you need to tell your program to get the image if the camera connection is successful and save the data. 
+
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
@@ -75,7 +77,10 @@ PHOTO CODE
             Bitmap photo = (Bitmap) data.getExtras().get("data");
     userImage.setImageBitmap(photo);
 
-SAVE FILE 
+
+###### SAVE FILE
+ 
+Saving and accessing a file are pretty similar. To save a file, we would need to make use of the FileOutPutStream method. Doing so will allow you to create an object that you can use to access the given file. Once youve done that, you can request that the created object openfileOutput() and write() to file. You will have to ensure that you close the file. Sample output is provided below. This is for saving the information the user provides:
     FileOutputStream oStream;
 
         try {
@@ -86,8 +91,9 @@ SAVE FILE
             e.printStackTrace();
             throw e;
         }
+You can apply the same general concepts to make the saved information appear to the user with the FileInputStream method. 
 
-RECORDING
+###### RECORDING
 
         mRecorder = new MediaRecorder();
         mRecorder.setAudioSource(MediaRecorder.AudioSource.MIC);
@@ -103,25 +109,6 @@ RECORDING
 
         mRecorder.start();
     }
-
-DISPLAY FILE
-    FileInputStream inStream;
-        StringBuilder stringbuilt = new StringBuilder();
-
-
-        inStream = openFileInput(FILENAME);
-        InputStreamReader inputStreamReader = new InputStreamReader(inStream);
-        BufferedReader bufferedReader = new BufferedReader(inputStreamReader);
-        String line = "";
-
-        while ((line = bufferedReader.readLine()) != null){
-                stringbuilt.append(line);
-        }
-
-        inStream.close();
-        contenttoDisplay.setText(stringbuilt);
-        contenttoDisplay.setVisibility(View.VISIBLE);
-
 
 
 ## Summary and Lessons Learned
