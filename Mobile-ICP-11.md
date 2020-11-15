@@ -26,7 +26,7 @@ Clicking the Locate Me tab will bring the user to a new activity. There, they wi
 
 Clicking the Take Photo tab will bring the user to a new activity. There, it will access the device's camera and allow the user to take a photo. The picture is then saved and displayed to the user. The user can cancel the photo or keep it.
 
-INSERT PHOTO KEEP HERE 
+![picTaken](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP11/Documentation/picTaken.png)
 
 Clicking the Record tab will bring the user to a new activity. There, the user will see 2 buttons. Clicking the Start Recording button will begin recording the user and change the button name to Stop Recording. After making the recording, the user can select the Play Recording button. This will play back the recording the user just made and change the button name to Stop Playback.
 
