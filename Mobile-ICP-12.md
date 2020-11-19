@@ -82,14 +82,32 @@ INSERT LOG OUT IMAGES
 This assignment was provided source code to start with. The main abilities being implemented here would be the delete and update functionality. 
 
 ##### Delete
+Deleting information from a database using SQLite is a pretty straightforward bit of code. An object must be created to connect to the database. This can be accomplished using the SQLiteDatabse method. This can be accomplished using the format```SQLiteDatabase database = new SampleDBSQLiteHelper(this).getReadableDatabase()```. You may then use the object you created to delete requeted information. This can be done using ```database.delete(SampleDBContract.Employee.TABLE_NAME, SampleDBContract.Employee.COLUMN_FIRSTNAME + "='" + username + "'",null)```. This will remove the given information from the table. 
 
 ##### Update
+Updating the information provided by the user is a more involved process. An object to connect to the database is required in addition to an object that will access the information saved on the database. We can create object holding that information using ```ContentValues values = new ContentValues()```.  Afterward, we can make use of .put() to update the database with new inputs. For example, we can update the description section using by using ```values.put(SampleDBContract.Employee.COLUMN_LASTNAME, binding.lastnameEditText.getText().toString())```. This would be implemented as needed for the other columns.     
+From there you can begin updating the information and saving it to the data base. 
+
+        //updating info here
+        String update = SampleDBContract.Employee.COLUMN_FIRSTNAME + "='" + username + "'";
+        database.update(SampleDBContract.Employee.TABLE_NAME,values ,update,null);
 
 #### Firebase
+
 This assignment was provided source code to start with. The main abilities being implemented here would be the delete and log out functionality. 
 
 ##### Delete
+Deleting information from Firebase is straightforward. By making use of the .removeValue() function, we can delete the items based of the given child. For example, if you wished to remove the name from the database, you can use ```mFirebaseDatabase.child(userId).child("name").removeValue()```. The developer may decided to add additional functionality or error handling at this point. 
 
 ##### Logout
 
+Creating the log out functionality is very straight forward. Intents would need to be used to redirect the activity back to the sign in page. This can be accomplished using the code below:
+
+    Intent intent = new Intent ( HomeActivity.this, LoginActivity.class);
+    startActivity(intent);
+
+this can be created using a function or an onClickListener. It purely preference. 
+
 ### Summary and Lessons Learned
+
+This assignment proved how useful databases can be for managing information and making an application functional. As has already been shown, this information is very important, especially for the creation of applications that will use a log in feature. 
