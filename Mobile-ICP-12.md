@@ -1,6 +1,5 @@
 # Mobile Lesson 5:  Working with SQLite and Firebase
-
-IN PROGRESS 
+This ICP covers the use of databases and their information in an application. This section will use SQLite and Firebase for either application.  The integration of databases can allow for information to be easily stored and accessed for convenience and application functionality.   
 
 ## How to Use and Create Product
 * [How to Use Product](#how-to-use-product)
