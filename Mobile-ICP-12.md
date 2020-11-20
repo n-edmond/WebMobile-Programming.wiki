@@ -19,57 +19,51 @@ This ICP covers the use of databases and their information in an application. Th
 #### SQLite Employee App
 This is a simple application with the purpose of identifying the uses of SQLite as a database for android applications. The user will see a home page that will allow them to chose between two buttons:  Employeer Activity or Employee Activity.
 
-INSERT HOME IMAGE HERE
+![SQLHome](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/SQLHome.png)
 
 If the user chose Employeer Activity, they are directed to a new activity. There, it would ask the user to input the Employer name, a description, and a date founded. They can then save that information
 
-INSERT EMPLOYEER ACTIVITY, INSERT INFORMATOIN TYPED IN, INSERT IMAGE OF SAVED DATA.
+![EmployerAct](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/EmployeerAct.png) ![EmployerActShow](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/EmployeerActShow.png)
 
 The user can also use the search function, this would bring up results for the employer they've requested.
 
-INSERT SEARCH IMAGE
-
 If the user chose Employee Activity, they are directed to a new activity. There,, it would ask the user to input the Employee name, birth date, a description, start date. The user then has the option to save that information. 
 
-INSERT EMPLOYEE ACTIVITY, INSERT INFO TYPED IN, INSERT IMAGE OF SAVED DATA.
+![EmployeeInfo](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/EmployeeInfo.png) 
 
-The user can also use the search function, this would bring up results for the employeE they've requested.
+The user can also use the search function, this would bring up results for the employee they've requested.
 
-INSERT SEARCH IMAGE
+![SearchResults](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/SearchResults.png)
 
 The user can update the employee information using the update button. The user would input the changes they want to make then select update.
 
-INSERT INFO TYPED, INSERT UPDATE PICTURE
+![SQLUpdate](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/SQLUpdate.png)
 
 The user may also delete employee information using the delete button. The user would input the employee info they would like to delete, then select delete.
 
-INSERT INFO TYPED, INSERT DELETE PICTURE
+![SQLDelete](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/SQLDelete.png)
 
 #### Firebase Login App
 
 This is a basic application with the purpose of identifying the uses of Firebase as a database for android applications. The user will see a home page displaying SIGN IN or SIGN UP. Selecting SIGN in will display log in, registration, and forgot password options
 
-INSERT IMAGE OF HOME PAGE 
+![Home](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/Home.png)
 
 If the user has forgotten their passowrd, they will be directed to a new activity. It will then request that they provide their email with the goal of emailing password reset instructions.
 
-INSERT FORGOT PASSWORD IMAGE HERE
+![forgotPassword](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/forgotPassword.png) ![email](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/email.png)
 
 If the user selects SIGN UP or registration from the SIGN IN page, they will be directed to a new activity. It will display a form for the user to fill out so they may create an account. 
 
-INSERT IMAGE OF SIGN UP HERE
+![ClickRegister](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/ClickRegister.png) ![createAccount](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/createAccount.png) ![addedToFirebase](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/addedToFirebase.png)
 
-Once the user has actually signed into their account, they will see a new page. It will allow them to enter a name and a phone number.
+Once the user has actually signed into their account, they will see a new page. It will allow them to enter a name and a phone number. The user can then save the data. Once the user has input data, they have the option to update if desired. 
 
-INSERT LOGGED IN IMAGE
+![signIn](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/signIn.png) ![saveInfo](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/saveInfo.png) ![updateInfo](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/updateInfo.png)
 
-The user can then save the data.
+The user could also delete their account. This will remove their account entirely from the system.
 
-INSERT SAVED DATA IMAGE
-
-The user could also delete the data. This will remove the name and phone number from the system.
-
-INSERT REMOVED IMAGE
+![AreYouSure](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/AreYouSure.png) ![DelPage](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/DelPage.png) ![AccountDel](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/AccountDel.png)
 
 Finally, the user can log out. This will direct them back to the sign in page.
 
