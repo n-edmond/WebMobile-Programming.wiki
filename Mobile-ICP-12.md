@@ -81,22 +81,27 @@ Deleting information from a database using SQLite is a pretty straightforward bi
 Updating the information provided by the user is a more involved process. An object to connect to the database is required in addition to an object that will access the information saved on the database. We can create object holding that information using ```ContentValues values = new ContentValues()```.  Afterward, we can make use of .put() to update the database with new inputs. For example, we can update the description section using by using ```values.put(SampleDBContract.Employee.COLUMN_LASTNAME, binding.lastnameEditText.getText().toString())```. This would be implemented as needed for the other columns.     
 From there you can begin updating the information and saving it to the data base. 
 
-        //updating info here
-        String update = SampleDBContract.Employee.COLUMN_FIRSTNAME + "='" + username + "'";
-        database.update(SampleDBContract.Employee.TABLE_NAME,values ,update,null);
+        database.update(SampleDBContract.Employee.TABLE_NAME, values, "_id="+id, null);
+
+        //gives notification that update has been done
+        Log.i("THIS IS ID",Integer.toString(id));
+        Toast.makeText(EmployeeActivity.this, "The record has been updated for " + fname + "ID " + id , Toast.LENGTH_LONG).show();
+        readFromDB();
 
 #### Firebase
 
 This assignment was provided source code to start with. The main abilities being implemented here would be the delete and log out functionality. 
 
 ##### Delete
-Deleting information from Firebase is straightforward. By making use of the .removeValue() function, we can delete the items based of the given child. For example, if you wished to remove the name from the database, you can use ```mFirebaseDatabase.child(userId).child("name").removeValue()```. The developer may decided to add additional functionality or error handling at this point. 
+Deleting information from Firebase is pretty involved if you would like the user to be notified and for the interface to look appealing. The user's current information must be accessed which can be accomplished using ``` firebaseUser = firebaseAuth.getCurrentUser()```. From there the ```firebaseUser.delete().addOnCompleteListener(new OnCompleteListener<Void>() {})``` to remove it from Firebase. Further instructions on how to do so  in a appealing manner can be found [here](https://firebase.google.com/docs/auth/android/manage-users)
 
 ##### Logout
 
 Creating the log out functionality is very straight forward. Intents would need to be used to redirect the activity back to the sign in page. This can be accomplished using the code below:
 
     Intent intent = new Intent ( HomeActivity.this, LoginActivity.class);
+    intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
+    intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TASK);
     startActivity(intent);
 
 this can be created using a function or an onClickListener. It purely preference. 
