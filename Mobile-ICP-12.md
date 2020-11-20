@@ -67,7 +67,7 @@ The user could also delete their account. This will remove their account entirel
 
 Finally, the user can log out. This will direct them back to the sign in page.
 
-INSERT LOG OUT IMAGES
+![LogOut](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/LogOut.png) ![Home](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP12/Documentation/Home.png)
 
 ### How to use Product
 #### SQLite
