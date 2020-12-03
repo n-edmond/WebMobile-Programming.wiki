@@ -4,6 +4,7 @@ This ICP covers the use of speech to text and text to speak functionalities. The
 ## How to Use and Create Product
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
+
 [Summary and Lessons Learned](#summary-and-lessons-learned)
 
 ## How to Use and Create Product
@@ -34,21 +35,18 @@ If the user asks anything aside from those questions, the app will inform them t
 ![recognize](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/recgonize.png)
 
 #### How to Create Product
-Having the application recognize the user's speech and reply in turn requires a bit of set up.
+Having the application recognize the user's speech and reply in turn requires a bit of set up. We must first set up an object that will allow us to access text-to-speech functionality. This an be accomplished using the code ```mTts = new TextToSpeech(this, this)```, where the first this would refer to the context of the app and the second this would refer to the OnItLister. Once you've done this, you need to begin accepting voice input. 
 
-```mTts = new TextToSpeech(this, this)```
-
-private void startVoiceInput() {
-        Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
-        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+        Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);//begin intent for recognizing
+        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);//recgonizes what user will say
         intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault());
-        intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Hello, How may I help you?");
+        intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Hello, How may I help you?");//gives hint for how to begin
         try {
             startActivityForResult(intent, REQ_CODE_SPEECH_INPUT);
         } catch (ActivityNotFoundException a) {
-            Toast.makeText(this, "Activity not found", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Activity not found", Toast.LENGTH_SHORT).show();//error handling
         }
-    }
+
 The developer may then begin the checks to ensure that the setup has worked correctly. 
 
     switch (status) {
@@ -72,7 +70,7 @@ From there you may begin setting up what you would like the app to do once the p
                 ArrayList<String> result = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
                 mVoiceInputTv.setText(result.get(0));
 
-
+You may now begin determining what you would like the user to ask and how to respond. 
 
 The idea of creating the questions the program will ask require similar processes and it is very straightforward to do. The app will check for user statements, which can be saved as a variable. In my case, I have named the variable input. The developer will then need to check if the input is equivalent to or contains a certain word, what will the program respond to. The below code snippet is assuming that the user is stating that they are not feeling well, and what should be done. 
 
