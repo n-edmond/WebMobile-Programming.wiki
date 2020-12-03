@@ -11,26 +11,45 @@ This ICP covers the use of speech to text and text to speak functionalities. The
 #### How to use Product
 This application serves to demonstrate how to use Text-to-Speech capabilities and some simple uses that can be done for the user. This app is basic medical assistant app. The app begins on a basic home page, greeting the user with a Hello.
 
-INSERT MAIN PAGE IMAGE HERE ADD HELLO SPEECH BUBBLE
+![Home](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/Home.png)
 
-The user then has the option to say Hello back. Once they Have done so, the app will ask for the user's name. The user may respond with "My name is", "My name's", or "I am". The program will then greet you by that name
+The user then has the option to say Hello back. Once they Have done so, the app will ask for the user's name. The user may respond with "My name is", "My name's", or "I am". The program will then greet you by that name then provide hints informing the user of questions they may ask. 
 
-INSERT IMAGE RESPONDING TO HELLO, ASKING NAME QUESTION, ANSWERING, RESPONSE
+![greeting](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/greeting.png) ![Hello_whatcanyouask](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/Hello_whatcanyouask.png)
 
-The app will then give a hint informing the user of the questions they may ask. The user can state to the app that "They are not feeling well", "They feel sick", or "They feel ill". The app will then respond asking for the user to describe their symptoms.
+The user can state to the app that "They are not feeling well", "They feel sick", or "They feel ill". The app will then respond asking for the user to describe their symptoms. Once the user has provided their symptoms, the app will then state they should speak with a professional and an assumption.
 
-INSERT IMAGE STATING THEY FEEL ILL, INSERT IMAGE ASKING FOR SYMPTOMS
+![symptom1](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/symptom1.png) ![symptom2](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/symptom2.png)
 
-Once the user has provided their symptoms, they may then ask the program "What medication should they take" or "What medications are needed". The program will recognize the word medication and work from there. This program will list 3 possible medications based off symptoms.
+Once the user has provided their symptoms, they may then ask the program "What medication should they take" or "What medications are needed". The program will recognize the word medication and work from there. This program will state what may be wrong and medication.
 
-INSERT IMAGE ASKING FOR MEDICINE, INSERT IMAGE PROVIDING MEDICINE CHOICES
+![medication](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/medication.png)
 
 Finally, the user may ask for the time. The app will then respond using 12hr notation with the current time in the user's time zone.
 
-INSERT IMAGE ASKING FOR TIME, INSERT RESPONSE.
+![time](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/time.png)
+
+If the user asks anything aside from those questions, the app will inform them they do not recognize the statement. 
+
+![recognize](https://github.com/n-edmond/WebMobile-Programming/blob/master/Mobile/ICP13/Documentation/recgonize.png)
 
 #### How to Create Product
 Having the application recognize the user's speech and reply in turn requires a bit of set up.
+
+```mTts = new TextToSpeech(this, this)```
+
+private void startVoiceInput() {
+        Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault());
+        intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Hello, How may I help you?");
+        try {
+            startActivityForResult(intent, REQ_CODE_SPEECH_INPUT);
+        } catch (ActivityNotFoundException a) {
+            Toast.makeText(this, "Activity not found", Toast.LENGTH_SHORT).show();
+        }
+    }
+The developer may then begin the checks to ensure that the setup has worked correctly. 
 
     switch (status) {
             case TextToSpeech.SUCCESS: {
@@ -42,6 +61,18 @@ Having the application recognize the user's speech and reply in turn requires a 
                     mTts.speak("Hello", TextToSpeech.QUEUE_ADD, null);
                 break;
     }
+
+From there you may begin setting up what you would like the app to do once the program begins. 
+
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+
+        if (requestCode == REQ_CODE_SPEECH_INPUT) {
+            if (resultCode == RESULT_OK && null != data) {
+                ArrayList<String> result = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+                mVoiceInputTv.setText(result.get(0));
+
+
 
 The idea of creating the questions the program will ask require similar processes and it is very straightforward to do. The app will check for user statements, which can be saved as a variable. In my case, I have named the variable input. The developer will then need to check if the input is equivalent to or contains a certain word, what will the program respond to. The below code snippet is assuming that the user is stating that they are not feeling well, and what should be done. 
 
