@@ -3,8 +3,6 @@
 * [What Problems Have Arisen](#what-problems-have-arisen)
 * [When Did the Problem Take Place](#when-did-the-problem-take-place)
 * [Why is This a Problem](#why-is-this-a-problem)
-* [Placeholder](#placeholder)
-* [Placeholder](#placeholder)
 
 [Product Information](#product-information)
 * [About Our Product](#about-our-product)
@@ -31,19 +29,25 @@ One of the college students’ most pressing issues is time management and assig
 Time management is a skill that many students lack. This problem, unfortunately, becomes far more prominent when students attain their first real bit of independence as they transition to college life. Their responsibilities expand, coupled with unforeseen circumstances that can derail planning and execution. Most of these events happen in college and other institutions of higher learning. Students’ learning how to manage their time effectively would go a long way in helping them ensure success in their academic pursuits.
 
 ###### Why is This a Problem
-Time management may have become a greater issue as the idea of two hours of studying per
-credit hour became more commonplace. This disproportionally affects low-income and minority
-communities, as they tend to have to work in college to support their academic advancement.
-They are also far more likely to see downward trends in their grades as their work obligations
-approach or exceed forty hours a week.
-We can lighten the load for these students, even if only a little, with an event planner. This will
-allow them to focus on the assignments as a whole instead of having to constantly check and
-keep track of changes to assignments as well as deadlines for completion.
+Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. This will allow them to focus on the assignments as a whole instead of having to constantly check and keep track of changes to assignments as well as deadlines for completion.
+
+
 
 ## Product Information
+###### About Our Product
+
+###### Data Retrieved For Product Creation
+
+###### How to Use Product
 
 
 ## Product Contributions
+
+###### Edmond
+
+###### Osula
+
+###### Helm
 
 
 ## References
