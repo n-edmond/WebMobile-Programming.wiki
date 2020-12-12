@@ -1,10 +1,14 @@
 [Our Story](#our-story)
 * [Placeholder](#placeholder)
+* [Who We're Here For](#who-were-here-for)
+* [What Problems Have Arisen](#what-problems-have-arisen)
+* [When Did the Problem Take Place](#when-did-the-problem-take-place)
 * [Placeholder](#placeholder)
 * [Placeholder](#placeholder)
 * [Placeholder](#placeholder)
 
 [How to Use and Create Product](#how-to-use-and-create-product)
+* [About Our Product](#about-our-product)
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
 
@@ -13,8 +17,25 @@
 * [Osula](#osula)
 * [Helm](#helm)
 
+[References](#references)
+
+## OUR STORY
+
+###### Who We're Here For
+Many students’ school lives are incredibly busy. In addition to balancing several courses and their workloads, they must also balance social obligations and earning money to pay bills. This disproportionately affects lower-income students. Due to these competing responsibilities, many things can slip through the cracks. The further students progress in their education, they have less time for other obligations. Around forty percent of all college students work thirty hours a week, and a quarter holds full-time jobs while being full-time students. Twenty-two percent of students are also parents. People need to unwind and decompress from their many obligations at times, lest they suffer burnout. With all of this in mind, their time can become
+saturated and hard to manage. These students would benefit from a method to help keep track of and organize their obligations.
+
+###### What Problems Have Arisen
+One of the college students’ most pressing issues is time management and assignment organization. These students would benefit from having a method to manage their time. However, it is common for students to struggle to find time to learn how to plan or create planners themselves which can lead to them feeling overwhelmed, stressed, and frustrated causing students to be perpetually behind in assignments. Their exhaustion, unfortunately, then leads to other issues with catching up with familial/social obligations and work requirements while trying to catch up with assignments. Additionally, assignments can simply be forgotten by students.
+
+###### When Did the Problem Take Place
+Time management is a skill that many students lack. This problem, unfortunately, becomes far more prominent when students attain their first real bit of independence as they transition to college life. Their responsibilities expand, coupled with unforeseen circumstances that can derail planning and execution. Most of these events happen in college and other institutions of higher learning. Students’ learning how to manage their time effectively would go a long way in helping them ensure success in their academic pursuits.
+
+
+
 
 REFERENCES
+
 https://stackoverflow.com/questions/56890382/not-show-androidx-appcompat-widget-toolbar/56890572
 
 https://developer.android.com/jetpack/androidx/releases/cardview
