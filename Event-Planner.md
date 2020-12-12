@@ -59,6 +59,16 @@ INSERT WEEKLY VIEW PROCESS
 
 
 ## References
+“10 Time Management Tips For Students,” GradePower Learning, 28-May-2019. [Online]. Available: https://gradepowerlearning.com/10-time-management-tips-students/. [Accessed: 25-Sep-2020].
+
+“Balancing Work and Learning: Implications for Low-Income Students,” CEW Georgetown. [Online]. Available: https://cew.georgetown.edu/cew- reports/learnandearn/. [Accessed: 25-Sep-2020].
+
+C. N. Davidson, “Inside Higher Ed,” Academics should rethink the way they assign homework (opinion), 13-May-2020. [Online]. Available:
+https://www.insidehighered.com/advice/2020/05/13/academics-should-rethink-way-they-assign-homework-opinion. [Accessed: 25-Sep-2020].
+
+R. V. Adams and E. Blair, “Impact of Time Management Behaviors on Undergraduate Engineering Students’ Performance,” SAGE Open, vol. 9, no. 1, Jan. 2019.
+
+B. K. Britton and A. Tesser, “Effects of time-management practices on college grades.,” Journal of Educational Psychology, vol. 83, no. 3, pp. 405–410, Sep. 1991.
 
 https://stackoverflow.com/questions/56890382/not-show-androidx-appcompat-widget-toolbar/56890572
 
