@@ -39,6 +39,14 @@ Time management may have become a greater issue as the idea of two hours of stud
 ###### Data Retrieved For Product Creation
 
 ###### How to Use Product
+The application will begin on a home page displaying several tabs. They are each used for varying purposes. The image below shows the entire list of options for the user to choose from:
+
+INSERT MAIN PAGE IMAGE HERE
+
+Beginning with the Weekly View, this tab will take you to a new activity that will display a list of weekdays. The user can then select one of those days, bringing up a new activity that will display the events scheduled for that day
+
+INSERT WEEKLY VIEW PROCESS
+
 
 
 ## Product Contributions
