@@ -1,5 +1,4 @@
 [Our Story](#our-story)
-* [Placeholder](#placeholder)
 * [Who We're Here For](#who-were-here-for)
 * [What Problems Have Arisen](#what-problems-have-arisen)
 * [When Did the Problem Take Place](#when-did-the-problem-take-place)
@@ -9,10 +8,10 @@
 
 [Product Information](#product-information)
 * [About Our Product](#about-our-product)
+* [Data Retrieved for Product Creation](#data-retrieved-for-product-creation)
 * [How to Use Product](#how-to-use-product)
-* [How to Create Product](#how-to-create-product)
 
-[Project Contributions](#project-contributions)
+[Product Contributions](#product-contributions)
 * [Edmond](#edmond)
 * [Osula](#osula)
 * [Helm](#helm)
@@ -34,7 +33,7 @@ Time management is a skill that many students lack. This problem, unfortunately,
 ## Product Information
 
 
-## Project Contributions
+## Product Contributions
 
 
 ## References
