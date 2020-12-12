@@ -7,7 +7,7 @@
 * [Placeholder](#placeholder)
 * [Placeholder](#placeholder)
 
-[How to Use and Create Product](#how-to-use-and-create-product)
+[Product Information](#product-information)
 * [About Our Product](#about-our-product)
 * [How to Use Product](#how-to-use-product)
 * [How to Create Product](#how-to-create-product)
@@ -31,10 +31,13 @@ One of the college students’ most pressing issues is time management and assig
 ###### When Did the Problem Take Place
 Time management is a skill that many students lack. This problem, unfortunately, becomes far more prominent when students attain their first real bit of independence as they transition to college life. Their responsibilities expand, coupled with unforeseen circumstances that can derail planning and execution. Most of these events happen in college and other institutions of higher learning. Students’ learning how to manage their time effectively would go a long way in helping them ensure success in their academic pursuits.
 
+## Product Information
 
 
+## Project Contributions
 
-REFERENCES
+
+## References
 
 https://stackoverflow.com/questions/56890382/not-show-androidx-appcompat-widget-toolbar/56890572
 
