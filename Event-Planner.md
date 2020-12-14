@@ -32,31 +32,60 @@ Time management is a skill that many students lack. This problem, unfortunately,
 Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. This will allow them to focus on the assignments as a whole instead of having to constantly check and keep track of changes to assignments as well as deadlines for completion.
 
 
-
 ## Product Information
 ###### About Our Product
 
 ###### Data Retrieved For Product Creation
+REQUEST API INFO
+
+This application also uses the Youtube API which requires a key to be able to use it. The developer would need a Google account to be able to generate a key for further access. When the API is created, we would need the channel ID and playlist ID, both of which can be accessed from certain parts of the YouTube URL. From there, we would want to access the number of videos and the videos themselves. This information would be saved and displayed to the user as a scrolling list of choices to choose from.
 
 ###### How to Use Product
+Weekly View
 The application will begin on a home page displaying several tabs. They are each used for varying purposes. The image below shows the entire list of options for the user to choose from:
 
 INSERT MAIN PAGE IMAGE HERE
 
-Beginning with the Weekly View, this tab will take you to a new activity that will display a list of weekdays. The user can then select one of those days, bringing up a new activity that will display the events scheduled for that day
+Weekly View allows the user to see a 7-day window of their upcoming events. This tab will take you to a new activity that will display a list of weekdays. The user can then select one of those days, bringing up a new activity that will display the events scheduled for that day.
 
 INSERT WEEKLY VIEW PROCESS
 
+Calendar View allows the user to see their upcoming events in a month-to-month format. This tab will take you to a new activity that will display the google calendar app. The user can add events as desired.
+
+INSERT MONTHLY VIEW PROCESS
+
+University Bookstore will allow the user to purchase books needed for their course work. This tab will redirect to the UMKC.bookstore page where there the user can browse as desired.
+
+INSERT BOOKSTORE PROCESS
+
+University Email will allow the user to access their student email as needed. This tab will redirect to the UMKC student log in for their emails. They would then log in as needed.
+
+INSERT EMAIL PROCESS
+
+Educational Resources contain a vast source of data. There, the user will be able to search for study material based off their majors. This tab will redirect to a Library System.
+
+INSERT EDUCATIONAL RESOURCE PROCESS
+
+
+Mindfulness contains videos offering meditation to help destress. This tab will redirect to a new activity, which will display youtube videos.
+
+INSERT MINDFULNESS PROCESS
+
+Entertainment contains various links to some of the most commonly used social media. This tab will contain 6 selections that the user may choose from. Each selection will redirect to a new page where the user may then log in to access their information.
+
+INSERT ENTERTAINMENT PROCESS
 
 
 ## Product Contributions
 
 ###### Edmond
+- Layout design, Starter Code/activities, Youtube API
 
 ###### Osula
+Database Implementation and Management, Project report documentation
 
 ###### Helm
-
+ Canvas API Implementation, Project report documentation, and Backend Debugging
 
 ## References
 “10 Time Management Tips For Students,” GradePower Learning, 28-May-2019. [Online]. Available: https://gradepowerlearning.com/10-time-management-tips-students/. [Accessed: 25-Sep-2020].
