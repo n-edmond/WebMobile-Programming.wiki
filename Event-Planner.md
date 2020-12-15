@@ -1,23 +1,27 @@
 
-[Our Story](#our-story)
+**_Our Story_**
 * [Who We're Here For](#who-were-here-for)
 * [What Problems Have Arisen](#what-problems-have-arisen)
 * [When Did the Problem Take Place](#when-did-the-problem-take-place)
 * [Why is This a Problem](#why-is-this-a-problem)
 
-[Product Information](#product-information)
+_**Product Information**_
 * [About Our Product](#about-our-product)
 * [Data Retrieved for Product Creation](#data-retrieved-for-product-creation)
 * [How to Use Product](#how-to-use-product)
 
-[Product Contributions](#product-contributions)
+_**Product Contributions**_
 * [Edmond](#edmond)
 * [Osula](#osula)
 * [Helm](#helm)
 
-[References](#references)
+_**References**_
+* [References Used](#references-used)
 
-## OUR STORY
+
+--------------------------------------------------------------------------------------------------------------------
+
+## _**Our Story**_
 
 ###### Who We're Here For
 Many students’ school lives are incredibly busy. In addition to balancing several courses and their workloads, they must also balance social obligations and earning money to pay bills. This disproportionately affects lower-income students. Due to these competing responsibilities, many things can slip through the cracks. The further students progress in their education, they have less time for other obligations. Around forty percent of all college students work thirty hours a week, and a quarter holds full-time jobs while being full-time students. Twenty-two percent of students are also parents. People need to unwind and decompress from their many obligations at times, lest they suffer burnout. With all of this in mind, their time can become
@@ -33,61 +37,61 @@ Time management is a skill that many students lack. This problem, unfortunately,
 Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. This will allow them to focus on the assignments as a whole instead of having to constantly check and keep track of changes to assignments as well as deadlines for completion.
 
 
-## Product Information
+_**## Product Information**_
 ###### About Our Product
 
 ###### Data Retrieved For Product Creation
-REQUEST API INFO
+This application uses google's API which requires an OAuth to be able to use it. The developer would need to obtain that information. When the API is accessed, one would need to access the user's calendar and get the events table. That information is then parsed and added to the Individual view where the user will be able to view that information. 
 
 This application also uses the Youtube API which requires a key to be able to use it. The developer would need a Google account to be able to generate a key for further access. When the API is created, we would need the channel ID and playlist ID, both of which can be accessed from certain parts of the YouTube URL. From there, we would want to access the number of videos and the videos themselves. This information would be saved and displayed to the user as a scrolling list of choices to choose from.
 
 ###### How to Use Product
 Weekly View
-The application will begin on a login screen. The user must register if they do not already have an account
-INSERT REGISTRATION PROCESS
+The application will begin on a login screen. The user must register if they do not already have an account After completing their registration, the user may log in. The app will ask for the user to provide their information and it will continue to the main page.
 
-After completing their registration, the user may log in. The app will ask for the user to provide their information and it will continue to the main page.
-
-INSERT SIGN IN PROCESS
+![logIn](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/logIn.png)
 
 Once the user has filled out the form, they will be directed to the main page showing a selection of choices a user may make. 
 
-INSERT MAIN PAGE IMAGE HERE
+![complete_list](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/complete_list.png)
 
 Weekly View allows the user to see a 7-day window of their upcoming events. This tab will take you to a new activity that will display a list of weekdays. The user can then select one of those days, bringing up a new activity that will display the events scheduled for that day.
 
-INSERT WEEKLY VIEW PROCESS
+![weekly](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/weekly.png)
 
 Calendar View allows the user to see their upcoming events in a month-to-month format. This tab will take you to a new activity that will display the google calendar app. The user can add events as desired.
 
-INSERT MONTHLY VIEW PROCESS
+![monthly](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/monthly.png)
 
 University Bookstore will allow the user to purchase books needed for their course work. This tab will redirect to the UMKC.bookstore page where there the user can browse as desired.
 
-INSERT BOOKSTORE PROCESS
+![university](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/university.png)
 
 University Email will allow the user to access their student email as needed. This tab will redirect to the UMKC student log in for their emails. They would then log in as needed.
 
 INSERT EMAIL PROCESS
 
-Educational Resources contain a vast source of data. There, the user will be able to search for study material based off their majors. This tab will redirect to a Library System.
+Educational Resources contain a vast source of data. There, the user will be able to search for study material based on their majors. This tab will redirect to a Library System.
 
-INSERT EDUCATIONAL RESOURCE PROCESS
+![education](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/education.png)
 
 
-Mindfulness contains videos offering meditation to help destress. This tab will redirect to a new activity, which will display youtube videos.
+Mindfulness contains videos offering meditation to help destress. This tab will redirect to a new activity, which will display youtube videos. The user may then scroll down and select a video choice.
 
-INSERT MINDFULNESS PROCESS
+![mindfulness](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/mindfulness.png)
 
 Entertainment contains various links to some of the most commonly used social media. This tab will contain 6 selections that the user may choose from. Each selection will redirect to a new page where the user may then log in to access their information.
 
-INSERT ENTERTAINMENT PROCESS
+![warGame](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/warGame.png)
 
 
-## Product Contributions
+![otherA](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/otherA.png)
+
+
+_**## Product Contributions**_
 
 ###### Edmond
-Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. 
+Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. The product makes use of many different views including card, layout, relative, and recycler. The youtube API is used to display the video by accessing the channel's Id and the video Id. It is then displayed in recycler view and is allowed to play using YouTube View. Many public libraries were implemented. 
 
 ###### Osuala
 Osuala was in charge of database implementation and management. He created the Login and Registration activities. There, new users are able to register with their email addresses and a 6-digit password. Upon registration, the user will be able to log in and get access to the app's valuable resources and features. Their email address is also authenticated with Firebase. Users who have already created an account can immediately sign in to the app or stay signed in as long as they wish. They can also logout from the app, to keep their events private.
@@ -95,7 +99,10 @@ Osuala was in charge of database implementation and management. He created the L
 ###### Helm
 Helm was in charge of the Google API Implementation and general application debugging. Working with Osuala, they implemented the capabilities to connect the Weekly and Monthly Views to the google calendar. This is done by accessing the user's locally stored google calendar events for the selected day of the week. these events are then returned as a table that the program will parse through and apply to the proper day in the weekly view. The user is then able to view the events as desired.
 
-## References
+_**## References**_
+
+###### References Used
+
 “10 Time Management Tips For Students,” GradePower Learning, 28-May-2019. [Online]. Available: https://gradepowerlearning.com/10-time-management-tips-students/. [Accessed: 25-Sep-2020].
 
 “Balancing Work and Learning: Implications for Low-Income Students,” CEW Georgetown. [Online]. Available: https://cew.georgetown.edu/cew- reports/learnandearn/. [Accessed: 25-Sep-2020].
@@ -107,6 +114,9 @@ R. V. Adams and E. Blair, “Impact of Time Management Behaviors on Undergraduat
 
 B. K. Britton and A. Tesser, “Effects of time-management practices on college grades.,” Journal of Educational Psychology, vol. 83, no. 3, pp. 405–410, Sep. 1991.
 
+
+**_Resources used to understand how to implement certain processes are listed below:_**
+
 https://stackoverflow.com/questions/56890382/not-show-androidx-appcompat-widget-toolbar/56890572
 
 https://developer.android.com/jetpack/androidx/releases/cardview
@@ -114,3 +124,5 @@ https://developer.android.com/jetpack/androidx/releases/cardview
 https://developer.android.com/topic/libraries/support-library/packages#design
 
 https://developer.android.com/training/appbar/setting-up
+
+https://developers.google.com/youtube/v3
