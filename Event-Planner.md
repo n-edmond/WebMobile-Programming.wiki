@@ -34,11 +34,12 @@ One of the college students’ most pressing issues is time management and assig
 Time management is a skill that many students lack. This problem, unfortunately, becomes far more prominent when students attain their first real bit of independence as they transition to college life. Their responsibilities expand, coupled with unforeseen circumstances that can derail planning and execution. Most of these events happen in college and other institutions of higher learning. Students’ learning how to manage their time effectively would go a long way in helping them ensure success in their academic pursuits.
 
 ###### Why is This a Problem
-Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. This will allow them to focus on the assignments as a whole instead of having to constantly check and keep track of changes to assignments as well as deadlines for completion.
+Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. 
 
 
 _**## Product Information**_
 ###### About Our Product
+This application is an Event Planner. It is a one-stop application that provides many of the most commonly required processes to help benefit students in their educational pursuits. The goal of our product is to allow our users, specifically students, to focus on their assignments and tasks without the concern of forgetting about work. We aim to provide a simple, stress-free environment to help increase and improve student productivity. 
 
 ###### Data Retrieved For Product Creation
 This application uses google's API which requires an OAuth to be able to use it. The developer would need to obtain that information. When the API is accessed, one would need to access the user's calendar and get the events table. That information is then parsed and added to the Individual view where the user will be able to view that information. 
@@ -69,7 +70,7 @@ University Bookstore will allow the user to purchase books needed for their cour
 
 University Email will allow the user to access their student email as needed. This tab will redirect to the UMKC student log in for their emails. They would then log in as needed.
 
-INSERT EMAIL PROCESS
+![EmailProcess](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/EmailProcess.png)
 
 Educational Resources contain a vast source of data. There, the user will be able to search for study material based on their majors. This tab will redirect to a Library System.
 
