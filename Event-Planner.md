@@ -1,3 +1,4 @@
+
 [Our Story](#our-story)
 * [Who We're Here For](#who-were-here-for)
 * [What Problems Have Arisen](#what-problems-have-arisen)
@@ -42,7 +43,14 @@ This application also uses the Youtube API which requires a key to be able to us
 
 ###### How to Use Product
 Weekly View
-The application will begin on a home page displaying several tabs. They are each used for varying purposes. The image below shows the entire list of options for the user to choose from:
+The application will begin on a login screen. The user must register if they do not already have an account
+INSERT REGISTRATION PROCESS
+
+After completing their registration, the user may log in. The app will ask for the user to provide their information and it will continue to the main page.
+
+INSERT SIGN IN PROCESS
+
+Once the user has filled out the form, they will be directed to the main page showing a selection of choices a user may make. 
 
 INSERT MAIN PAGE IMAGE HERE
 
@@ -79,13 +87,13 @@ INSERT ENTERTAINMENT PROCESS
 ## Product Contributions
 
 ###### Edmond
-- Layout design, Starter Code/activities, Youtube API
+Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. 
 
-###### Osula
-Database Implementation and Management, Project report documentation
+###### Osuala
+Osuala was in charge of database implementation and management. He created the Login and Registration activities. There, new users are able to register with their email addresses and a 6-digit password. Upon registration, the user will be able to log in and get access to the app's valuable resources and features. Their email address is also authenticated with Firebase. Users who have already created an account can immediately sign in to the app or stay signed in as long as they wish. They can also logout from the app, to keep their events private.
 
 ###### Helm
- Canvas API Implementation, Project report documentation, and Backend Debugging
+Helm was in charge of the Google API Implementation and general application debugging. Working with Osuala, they implemented the capabilities to connect the Weekly and Monthly Views to the google calendar. This is done by accessing the user's locally stored google calendar events for the selected day of the week. these events are then returned as a table that the program will parse through and apply to the proper day in the weekly view. The user is then able to view the events as desired.
 
 ## References
 “10 Time Management Tips For Students,” GradePower Learning, 28-May-2019. [Online]. Available: https://gradepowerlearning.com/10-time-management-tips-students/. [Accessed: 25-Sep-2020].
