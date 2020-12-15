@@ -5,7 +5,7 @@
 * [When Did the Problem Take Place](#when-did-the-problem-take-place)
 * [Why is This a Problem](#why-is-this-a-problem)
 
-_**Product Information**_
+**_Product Information_**
 * [About Our Product](#about-our-product)
 * [Data Retrieved for Product Creation](#data-retrieved-for-product-creation)
 * [How to Use Product](#how-to-use-product)
@@ -21,7 +21,7 @@ _**References**_
 
 --------------------------------------------------------------------------------------------------------------------
 
-## _**Our Story**_
+ _**Our Story**_
 
 ###### Who We're Here For
 Many students’ school lives are incredibly busy. In addition to balancing several courses and their workloads, they must also balance social obligations and earning money to pay bills. This disproportionately affects lower-income students. Due to these competing responsibilities, many things can slip through the cracks. The further students progress in their education, they have less time for other obligations. Around forty percent of all college students work thirty hours a week, and a quarter holds full-time jobs while being full-time students. Twenty-two percent of students are also parents. People need to unwind and decompress from their many obligations at times, lest they suffer burnout. With all of this in mind, their time can become
@@ -37,7 +37,7 @@ Time management is a skill that many students lack. This problem, unfortunately,
 Time management may have become a greater issue as the idea of two hours of studying per credit hour became more commonplace. This disproportionally affects low-income and minority communities, as they tend to have to work in college to support their academic advancement. They are also far more likely to see downward trends in their grades as their work obligations approach or exceed forty hours a week. We can lighten the load for these students, even if only a little, with an event planner. 
 
 
-_**## Product Information**_
+_**Product Information**_
 ###### About Our Product
 This application is an Event Planner. It is a one-stop application that provides many of the most commonly required processes to help benefit students in their educational pursuits. The goal of our product is to allow our users, specifically students, to focus on their assignments and tasks without the concern of forgetting about work. We aim to provide a simple, stress-free environment to help increase and improve student productivity. 
 
@@ -89,7 +89,7 @@ Entertainment contains various links to some of the most commonly used social me
 ![otherA](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/otherA.png)
 
 
-_**## Product Contributions**_
+_**Product Contributions**_
 
 ###### Edmond
 Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. The product makes use of many different views including card, layout, relative, and recycler. The youtube API is used to display the video by accessing the channel's Id and the video Id. It is then displayed in recycler view and is allowed to play using YouTube View. Many public libraries were implemented. 
@@ -100,7 +100,7 @@ Osuala was in charge of database implementation and management. He created the L
 ###### Helm
 Helm was in charge of the Google API Implementation and general application debugging. Working with Osuala, they implemented the capabilities to connect the Weekly and Monthly Views to the google calendar. This is done by accessing the user's locally stored google calendar events for the selected day of the week. these events are then returned as a table that the program will parse through and apply to the proper day in the weekly view. The user is then able to view the events as desired.
 
-_**## References**_
+_**References**_
 
 ###### References Used
 
