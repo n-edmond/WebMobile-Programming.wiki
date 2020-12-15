@@ -12,7 +12,7 @@
 
 _**Product Contributions**_
 * [Edmond](#edmond)
-* [Osula](#osula)
+* [Osuala](#osuala)
 * [Helm](#helm)
 
 _**References**_
