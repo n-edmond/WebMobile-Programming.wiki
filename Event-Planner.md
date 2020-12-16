@@ -48,7 +48,7 @@ This application also uses the Youtube API which requires a key to be able to us
 
 ###### How to Use Product
 Weekly View
-The application will begin on a login screen. The user must register if they do not already have an account After completing their registration, the user may log in. The app will ask for the user to provide their information and it will continue to the main page.
+The application will begin on a login screen. The user must register if they do not already have an account After completing their registration, the user may log in. The app will ask the user to provide their information. This information is not mandatory and they may opt to not include it. Launching the planner will direct the app to the page.
 
 ![logIn](https://github.com/n-edmond/WebMobile-Programming/blob/master/Final%20Project/Documentation/logIn.png)
 
