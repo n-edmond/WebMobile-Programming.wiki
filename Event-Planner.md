@@ -92,13 +92,13 @@ Entertainment contains various links to some of the most commonly used social me
 _**Product Contributions**_
 
 ###### Edmond
-Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. The product makes use of many different views including card, layout, relative, and recycler. The youtube API is used to display the video by accessing the channel's Id and the video Id. It is then displayed in recycler view and is allowed to play using YouTube View. Many public libraries were implemented. 
+Edmond was in charge of the layout of the main page, starter code,  and youtube API implementation. The product makes use of many different views including card, layout, relative, and recycler. The youtube API is used to display the video by accessing the channel's Id and the video Id. It is then displayed in recycler view and is allowed to play using YouTube View. Many public libraries were implemented. She also implemented the data sharing tab in the OCEL.AI webpage. 
 
 ###### Osuala
-Osuala was in charge of database implementation and management. He created the Login and Registration activities. There, new users are able to register with their email addresses and a 6-digit password. Upon registration, the user will be able to log in and get access to the app's valuable resources and features. Their email address is also authenticated with Firebase. Users who have already created an account can immediately sign in to the app or stay signed in as long as they wish. They can also logout from the app, to keep their events private.
+Osuala was in charge of database implementation and management. He created the Login and Registration activities. There, new users are able to register with their email addresses and a 6-digit password. Upon registration, the user will be able to log in and get access to the app's valuable resources and features. Their email address is also authenticated with Firebase. Users who have already created an account can immediately sign in to the app or stay signed in as long as they wish. They can also logout from the app, to keep their events private. He also implemented the applications tab in the OCEL.AL webpage. 
 
 ###### Helm
-Helm was in charge of the Google API Implementation and general application debugging. Working with Osuala, they implemented the capabilities to connect the Weekly and Monthly Views to the google calendar. This is done by accessing the user's locally stored google calendar events for the selected day of the week. these events are then returned as a table that the program will parse through and apply to the proper day in the weekly view. The user is then able to view the events as desired.
+Helm was in charge of the Google API Implementation and general application debugging. Working with Osuala, they implemented the capabilities to connect the Weekly and Monthly Views to the google calendar. This is done by accessing the user's locally stored google calendar events for the selected day of the week. these events are then returned as a table that the program will parse through and apply to the proper day in the weekly view. The user is then able to view the events as desired. He also implemented the storytelling tab in the OCEL.AI webpage. 
 
 _**References**_
 
